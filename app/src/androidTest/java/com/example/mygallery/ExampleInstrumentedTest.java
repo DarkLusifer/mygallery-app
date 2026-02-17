@@ -1,0 +1,1 @@
+// This file is no longer used. See ExampleInstrumentedTestJava.java or ExampleInstrumentedTest.kt

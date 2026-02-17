@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_photos"
+        android:icon="@drawable/ic_photo_themed"
+        android:title="Photos" />
+    <item
+        android:id="@+id/nav_videos"
+        android:icon="@drawable/ic_video_themed"
+        android:title="Videos" />
+    <item
+        android:id="@+id/nav_albums"
+        android:icon="@drawable/ic_album_themed"
+        android:title="Albums" />
+    <item
+        android:id="@+id/nav_recycle"
+        android:icon="@drawable/ic_delete_themed"
+        android:title="Recycle" />
+</menu>

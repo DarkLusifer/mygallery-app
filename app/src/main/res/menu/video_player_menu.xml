@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/btnShare"
+        android:icon="@drawable/ic_share"
+        android:title="Share" />
+    <item
+        android:id="@+id/btnEdit"
+        android:icon="@drawable/ic_edit"
+        android:title="Edit" />
+    <item
+        android:id="@+id/btnRotate"
+        android:icon="@drawable/ic_rotate"
+        android:title="Rotate" />
+    <item
+        android:id="@+id/btnDelete"
+        android:icon="@drawable/ic_delete"
+        android:title="Delete" />
+    <item
+        android:id="@+id/btnInfo"
+        android:icon="@drawable/ic_info"
+        android:title="Info" />
+</menu>
